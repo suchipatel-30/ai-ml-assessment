@@ -1,0 +1,13 @@
+<!doctype html>
+<title>Text Analyzer (Django POC)</title>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto">
+<h2>Text Analyzer &mdash; Django</h2>
+<form method="post">
+  {% csrf_token %}
+  <textarea name="text" rows="5" style="width:100%" placeholder="Type something...">{{ text }}</textarea><br>
+  <button type="submit">Analyze</button>
+</form>
+{% if error %}<p role="alert" style="color:#b42318">{{ error }}</p>{% endif %}
+{% if result %}<h3>Result</h3><pre>{{ result }}</pre>{% endif %}
+<p><small>JSON API: POST /api/analyze</small></p>
+</body>

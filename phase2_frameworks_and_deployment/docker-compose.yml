@@ -1,0 +1,19 @@
+services:
+  fastapi:
+    build: ./poc_fastapi
+    ports: ["8000:8000"]
+  flask:
+    build: ./poc_flask
+    ports: ["5000:5000"]
+  django:
+    build: ./poc_django
+    ports: ["8001:8001"]
+    environment:
+      DJANGO_DEBUG: "0"
+      DJANGO_SECRET_KEY: "change-me-in-real-deployments"
+  streamlit:
+    build: ./poc_streamlit
+    ports: ["8501:8501"]
+  gradio:
+    build: ./poc_gradio
+    ports: ["7860:7860"]

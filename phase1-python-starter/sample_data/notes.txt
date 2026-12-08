@@ -1,0 +1,4 @@
+Kick-off meeting moved to Monday.
+
+Remember to rotate the SSH keys.
+   Review pull request #42

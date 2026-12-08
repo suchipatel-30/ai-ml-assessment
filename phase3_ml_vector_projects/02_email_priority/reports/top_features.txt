@@ -1,0 +1,3 @@
+High   : eod, required, service, escalation, needs, approval, critical, tomorrow, deadline, signature, pm, threatening
+Medium : numbers, agenda, follow, sync, question, invoice, thursday, proposal, requested, rescheduled, meeting, status
+Low    : attending, company, blog, offer, inside, digest, engineering, picnic, rsvp, order, shipped, menu

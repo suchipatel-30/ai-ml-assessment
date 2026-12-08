@@ -1,0 +1,7 @@
+method,kind,hit_at_1,MRR
+Hybrid (TF-IDF+Emb),keyword,1.0,1.0
+Hybrid (TF-IDF+Emb),semantic,0.8,0.9
+TF-IDF,keyword,1.0,1.0
+TF-IDF,semantic,0.0,0.046
+Word2Vec (local),keyword,0.25,0.384
+Word2Vec (local),semantic,1.0,1.0

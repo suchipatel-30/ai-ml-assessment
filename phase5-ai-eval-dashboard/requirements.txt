@@ -1,0 +1,14 @@
+# Python 3.10 - 3.12 recommended. Use a fresh virtual environment.
+streamlit>=1.38,<1.50
+plotly>=5.20,<7
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+
+# Evaluation frameworks (judge + embeddings are local Ollama models)
+ragas==0.2.15
+langchain-ollama>=0.2.2,<0.4
+deepeval>=2.5,<4
+langchain-community>=0.3,<0.4
+sentry-sdk<3

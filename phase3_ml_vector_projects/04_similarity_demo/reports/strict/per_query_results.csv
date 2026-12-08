@@ -1,0 +1,43 @@
+method,query,kind,top_score,top_doc,correct
+TF-IDF,fixing my vehicle,semantic,0.0,(no match: all scores 0),False
+TF-IDF,car will not start,semantic,0.0,(no match: all scores 0),False
+TF-IDF,inoculations for my young feline,semantic,0.0,(no match: all scores 0),False
+TF-IDF,ideas for a delicious meal at home,semantic,0.408,Compare the interest rates before taking a home loan from the bank.,False
+TF-IDF,feeling unwell and need treatment,semantic,0.408,You need a valid passport and a visa to enter that country.,False
+TF-IDF,how to save cash and spend wisely,semantic,0.0,(no match: all scores 0),False
+TF-IDF,cheap airfare for my vacation,semantic,0.0,(no match: all scores 0),False
+TF-IDF,overseas trip paperwork,semantic,0.0,(no match: all scores 0),False
+TF-IDF,my computer is acting up,semantic,0.0,(no match: all scores 0),False
+TF-IDF,medicine for a high temperature,semantic,0.0,(no match: all scores 0),False
+TF-IDF,ERR_5021,keyword,0.378,The database query failed with error code ERR_5021 during deployment.,True
+TF-IDF,two-factor authentication,keyword,0.535,Use a strong password and enable two-factor authentication on your account.,True
+TF-IDF,sponge cake,keyword,0.5,"Mix flour, sugar and eggs to prepare a soft sponge cake.",True
+TF-IDF,brakes squeak,keyword,0.477,My automobile needs a new set of tires and the brakes squeak at low speed.,True
+Word2Vec (local),fixing my vehicle,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),car will not start,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),inoculations for my young feline,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),ideas for a delicious meal at home,semantic,0.971,Compare the interest rates before taking a home loan from the bank.,False
+Word2Vec (local),feeling unwell and need treatment,semantic,0.485,Set a monthly budget and track every expense to grow your savings.,False
+Word2Vec (local),how to save cash and spend wisely,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),cheap airfare for my vacation,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),overseas trip paperwork,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),my computer is acting up,semantic,0.0,(no match: all scores 0),False
+Word2Vec (local),medicine for a high temperature,semantic,0.472,Set a monthly budget and track every expense to grow your savings.,False
+Word2Vec (local),ERR_5021,keyword,0.0,(no match: all scores 0),False
+Word2Vec (local),two-factor authentication,keyword,0.986,The database query failed with error code ERR_5021 during deployment.,False
+Word2Vec (local),sponge cake,keyword,0.985,"Mix flour, sugar and eggs to prepare a soft sponge cake.",True
+Word2Vec (local),brakes squeak,keyword,0.984,The mechanic at the garage replaced the engine oil and checked the transmission.,False
+Hybrid (TF-IDF+Emb),fixing my vehicle,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),car will not start,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),inoculations for my young feline,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),ideas for a delicious meal at home,semantic,0.69,Compare the interest rates before taking a home loan from the bank.,False
+Hybrid (TF-IDF+Emb),feeling unwell and need treatment,semantic,0.357,You need a valid passport and a visa to enter that country.,False
+Hybrid (TF-IDF+Emb),how to save cash and spend wisely,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),cheap airfare for my vacation,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),overseas trip paperwork,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),my computer is acting up,semantic,0.0,(no match: all scores 0),False
+Hybrid (TF-IDF+Emb),medicine for a high temperature,semantic,0.236,Set a monthly budget and track every expense to grow your savings.,False
+Hybrid (TF-IDF+Emb),ERR_5021,keyword,0.189,The database query failed with error code ERR_5021 during deployment.,True
+Hybrid (TF-IDF+Emb),two-factor authentication,keyword,0.751,Use a strong password and enable two-factor authentication on your account.,True
+Hybrid (TF-IDF+Emb),sponge cake,keyword,0.742,"Mix flour, sugar and eggs to prepare a soft sponge cake.",True
+Hybrid (TF-IDF+Emb),brakes squeak,keyword,0.727,My automobile needs a new set of tires and the brakes squeak at low speed.,True

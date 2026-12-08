@@ -1,0 +1,44 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: visualsearch
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d visualsearch"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama
+    volumes:
+      - ollama:/root/.ollama          # model weights are kept between restarts
+    # GPU (optional): add  deploy.resources.reservations.devices  for NVIDIA
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/visualsearch
+      UPLOAD_DIR: /data/uploads
+      OLLAMA_URL: http://ollama:11434
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    volumes:
+      - uploads:/data/uploads
+      - hf_cache:/models                # SigLIP 2 + MiniLM weights are downloaded once
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
+  ollama:
+  uploads:
+  hf_cache:

@@ -1,0 +1,7 @@
+httpx>=0.27
+PyYAML>=6.0
+streamlit>=1.40
+pandas>=2.2
+pytest>=8.0
+# optional, gives exact token counts for OpenAI-style tokenizers (otherwise a chars/4 heuristic is used)
+# tiktoken>=0.7

@@ -1,0 +1,15 @@
+Model: LinearSVC (text+meta)
+
+              precision    recall  f1-score   support
+
+        High      0.971     0.882     0.924       152
+      Medium      0.925     0.925     0.925       254
+         Low      0.939     0.981     0.960       314
+
+    accuracy                          0.940       720
+   macro avg      0.945     0.929     0.936       720
+weighted avg      0.941     0.940     0.940       720
+
+macro-F1=0.9363
+weighted-F1=0.9399
+accuracy=0.9403

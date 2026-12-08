@@ -1,0 +1,6 @@
+.env
+__pycache__/
+logs/*.jsonl
+reports/*
+!reports/.gitkeep
+.pytest_cache/

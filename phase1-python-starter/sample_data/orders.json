@@ -1,0 +1,5 @@
+[
+  {"orderId": "A-1001", "customerName": " Neha ", "totalAmount": 250.5, "items": ["pen", "book"]},
+  {"orderId": "A-1002", "customerName": "Karan", "totalAmount": 99, "items": []},
+  {"orderId": "", "customerName": "", "totalAmount": null, "items": []}
+]

@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# Provider configuration. Change `active_provider` (or set env LLM_PROVIDER)
+# to switch between hosted and local models. NO code changes required.
+# Prices are USD per 1,000,000 tokens - verify against the vendor's pricing page.
+# ---------------------------------------------------------------------------
+active_provider: gemini
+
+logging:
+  path: logs/llm_calls.jsonl
+
+client:
+  max_retries: 3
+  backoff_seconds: 1.0
+
+providers:
+  gemini:                          # HOSTED provider (Google Gemini, free tier)
+    type: gemini
+    model: gemini-3.5-flash-lite   # a free-tier model; model names change - check Google AI Studio
+    api_key_env: GEMINI_API_KEY    # Store the secret in .env; never put the key itself here.
+    base_url: https://generativelanguage.googleapis.com
+    timeout_s: 60
+    context_window: 1000000        # Flash-class models: ~1M tokens (verify for your model)
+    min_interval_s: 5.0            # free tier ~15 requests/min -> space calls out
+    # thinking_budget: 0           # uncomment to disable "thinking" tokens on models that support it
+    pricing:                       # free tier = $0. For paid-tier equivalent cost, enter the
+      input_per_mtok: 0.0          # current prices from ai.google.dev/pricing here.
+      output_per_mtok: 0.0
+
+  ollama:                          # LOCAL open-source provider
+    type: ollama
+    model: llama3.2:3b             # run: ollama pull llama3.2:3b
+    base_url: http://localhost:11434
+    timeout_s: 300
+    context_window: 8192
+    pricing:
+      input_per_mtok: 0.0          # no per-token fee locally
+      output_per_mtok: 0.0
+      hardware_cost_per_hour: 0.10 # optional amortised GPU/electricity estimate
+
+  mock:                            # offline provider for tests / demos
+    type: mock
+    model: mock-1
+    context_window: 4096
+    latency_s: 0.0
+    pricing:
+      input_per_mtok: 1.0
+      output_per_mtok: 2.0

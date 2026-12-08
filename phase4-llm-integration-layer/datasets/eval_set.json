@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fact-1",
+    "category": "factual",
+    "prompt": "What is the capital of Australia?",
+    "accepted": [
+      "Canberra"
+    ]
+  },
+  {
+    "id": "fact-2",
+    "category": "factual",
+    "prompt": "Who wrote the novel 'Pride and Prejudice'?",
+    "accepted": [
+      "Jane Austen",
+      "Austen"
+    ]
+  },
+  {
+    "id": "fact-3",
+    "category": "factual",
+    "prompt": "What is the chemical symbol for gold?",
+    "accepted": [
+      "Au"
+    ]
+  },
+  {
+    "id": "fact-4",
+    "category": "factual",
+    "prompt": "In which year did World War II end?",
+    "accepted": [
+      "1945"
+    ]
+  },
+  {
+    "id": "fact-5",
+    "category": "factual",
+    "prompt": "What is the largest planet in our solar system?",
+    "accepted": [
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "math-1",
+    "category": "math",
+    "prompt": "What is 17 * 23?",
+    "accepted": [
+      "391"
+    ]
+  },
+  {
+    "id": "math-2",
+    "category": "math",
+    "prompt": "What is 15% of 240?",
+    "accepted": [
+      "36"
+    ]
+  },
+  {
+    "id": "math-3",
+    "category": "math",
+    "prompt": "What is the square root of 144?",
+    "accepted": [
+      "12"
+    ]
+  },
+  {
+    "id": "math-4",
+    "category": "math",
+    "prompt": "A train travels 60 km/h for 2.5 hours. How many km does it travel?",
+    "accepted": [
+      "150"
+    ]
+  },
+  {
+    "id": "reason-1",
+    "category": "reasoning",
+    "prompt": "If all bloops are razzies and all razzies are lazzies, are all bloops lazzies? Answer yes or no.",
+    "accepted": [
+      "yes"
+    ]
+  },
+  {
+    "id": "reason-2",
+    "category": "reasoning",
+    "prompt": "Tom is taller than Sam. Sam is taller than Raj. Who is the shortest?",
+    "accepted": [
+      "Raj"
+    ]
+  },
+  {
+    "id": "reason-3",
+    "category": "reasoning",
+    "prompt": "What comes next in the sequence: 2, 4, 8, 16, ?",
+    "accepted": [
+      "32"
+    ]
+  },
+  {
+    "id": "extract-1",
+    "category": "extraction",
+    "prompt": "Extract the email address: 'Contact us at support@acme.io for help.'",
+    "accepted": [
+      "support@acme.io"
+    ]
+  },
+  {
+    "id": "extract-2",
+    "category": "extraction",
+    "prompt": "Extract the city: 'The conference will be held in Pune on 5 March.'",
+    "accepted": [
+      "Pune"
+    ]
+  },
+  {
+    "id": "classify-1",
+    "category": "classification",
+    "prompt": "Sentiment (positive or negative): 'The service was terrible and the food was cold.'",
+    "accepted": [
+      "negative"
+    ]
+  },
+  {
+    "id": "classify-2",
+    "category": "classification",
+    "prompt": "Sentiment (positive or negative): 'Absolutely loved the app, works flawlessly!'",
+    "accepted": [
+      "positive"
+    ]
+  },
+  {
+    "id": "lang-1",
+    "category": "language",
+    "prompt": "Translate 'good morning' to Spanish.",
+    "accepted": [
+      "buenos días",
+      "buenos dias"
+    ]
+  },
+  {
+    "id": "code-1",
+    "category": "code",
+    "prompt": "In Python, what built-in function returns the length of a list?",
+    "accepted": [
+      "len"
+    ]
+  },
+  {
+    "id": "code-2",
+    "category": "code",
+    "prompt": "What HTTP status code means 'Not Found'?",
+    "accepted": [
+      "404"
+    ]
+  },
+  {
+    "id": "fmt-1",
+    "category": "instruction",
+    "prompt": "Reply with exactly one word: the opposite of 'hot'.",
+    "accepted": [
+      "cold"
+    ]
+  }
+]

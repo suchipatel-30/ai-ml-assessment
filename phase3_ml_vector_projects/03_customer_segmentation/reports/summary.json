@@ -1,0 +1,6 @@
+{
+  "chosen_k": 5,
+  "elbow_k": 4,
+  "statistically_best_k": 4,
+  "silhouette": 0.4096888136206037
+}

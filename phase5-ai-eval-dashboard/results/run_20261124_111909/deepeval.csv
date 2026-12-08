@@ -1,0 +1,3 @@
+model,id,deepeval_answer_relevancy,deepeval_faithfulness,deepeval_correctness,deepeval_error
+qwen2.5:7b,Q11,1.0,0.75,1.0,
+llama3.2:latest,Q11,1.0,1.0,0.8,

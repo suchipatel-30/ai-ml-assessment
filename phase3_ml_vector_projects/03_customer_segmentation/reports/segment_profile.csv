@@ -1,0 +1,6 @@
+segment,customers,recency_days,frequency,monetary,avg_order_value,tenure_months,discount_share,return_rate,total_revenue,pct_customers,pct_revenue,action,tactics,kpi
+Champions,375,10.0,28.0,3312.91,118.86,35.8,0.15,0.04,1322037.54,15.0,55.4,Reward & retain,"VIP / early-access programme, referral incentives, no blanket discounts","Retention rate, referrals"
+Loyal Regulars,630,30.0,13.0,924.26,69.33,30.3,0.24,0.05,633368.08,25.2,26.5,Grow basket size,"Cross-sell & bundle offers, loyalty-points tiers to move them toward Champion","Avg order value, upgrade rate"
+Discount Hunters,449,42.0,12.0,413.55,34.02,18.5,0.75,0.15,196359.95,18.0,8.2,Protect margin,"Limit blanket coupons, use threshold offers (spend X get Y), push higher-margin bundles","Gross margin, coupon cost per order"
+At-Risk / Lapsed,621,201.0,5.0,262.11,54.66,30.4,0.3,0.08,176723.62,24.8,7.4,Win back before they churn,"Personalised 'we miss you' email/SMS, time-limited comeback offer, feedback survey","Reactivation rate, win-back ROI"
+New Customers,425,22.0,2.0,111.79,59.28,2.9,0.3,0.06,57168.32,17.0,2.4,Onboard & convert to 2nd purchase,"Welcome series, 2nd-order incentive within 30 days, product education",2nd-purchase rate in 30/60 days
