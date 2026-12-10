@@ -1,5 +1,12 @@
--- Run as a PostgreSQL administrator. Replace the password before use.
-CREATE ROLE phase6_reader LOGIN PASSWORD 'change_me';
+-- Run as a PostgreSQL administrator. CHANGE the password before any real use.
+-- (The Docker setup runs this automatically; the dev password matches .env.example.)
+DO $$
+BEGIN
+    IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname = 'phase6_reader') THEN
+        CREATE ROLE phase6_reader LOGIN PASSWORD 'admin123';
+    END IF;
+END
+$$;
 GRANT CONNECT ON DATABASE opencart_phase6 TO phase6_reader;
 GRANT USAGE ON SCHEMA public TO phase6_reader;
 GRANT SELECT ON ALL TABLES IN SCHEMA public TO phase6_reader;

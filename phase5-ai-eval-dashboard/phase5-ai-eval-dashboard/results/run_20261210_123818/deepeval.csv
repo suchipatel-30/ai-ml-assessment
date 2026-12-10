@@ -1,0 +1,15 @@
+model,id,deepeval_correctness,deepeval_answer_relevancy,deepeval_error
+gpt-oss:20b,Q01,1.0,1.0,
+gpt-oss:20b,Q02,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+gpt-oss:20b,Q03,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+gpt-oss:20b,Q04,,,deepeval_correctness: Expecting value: line 1 column 1 (char 0); deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+gpt-oss:20b,Q05,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+dlasher/Qwen3.5-4B:IQ4_NL,Q01,1.0,1.0,
+dlasher/Qwen3.5-4B:IQ4_NL,Q02,1.0,1.0,
+dlasher/Qwen3.5-4B:IQ4_NL,Q03,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+dlasher/Qwen3.5-4B:IQ4_NL,Q05,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+qwen3:8b,Q01,1.0,1.0,
+qwen3:8b,Q02,1.0,1.0,
+qwen3:8b,Q03,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+qwen3:8b,Q04,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 
+qwen3:8b,Q05,1.0,,deepeval_answer_relevancy: Expecting value: line 1 column 1 (char 0); 

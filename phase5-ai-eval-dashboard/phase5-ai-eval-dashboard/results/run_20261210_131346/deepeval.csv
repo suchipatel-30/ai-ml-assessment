@@ -1,0 +1,4 @@
+model,id,deepeval_correctness,deepeval_answer_relevancy,deepeval_error
+gpt-oss:20b,Q01,1.0,1.0,
+dlasher/Qwen3.5-4B:IQ4_NL,Q01,1.0,1.0,
+qwen3:8b,Q01,1.0,1.0,

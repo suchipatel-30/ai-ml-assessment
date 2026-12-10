@@ -1,0 +1,67 @@
+# One command starts everything:   docker compose up --build
+# Then open http://localhost:8501
+#
+# Ollama runs on the LAN host at 192.168.1.195. Ensure gpt-oss:20b and nomic-embed-text are
+# available there before starting the app.
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: opencart_phase6
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Files run in alphabetical order on the FIRST start only: tables -> sample data -> app role
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./database/sample_data.sql:/docker-entrypoint-initdb.d/02_sample_data.sql:ro
+      - ./database/create_app_role.sql:/docker-entrypoint-initdb.d/03_app_role.sql:ro
+    ports:
+      - "5433:5432"          # optional: connect from your PC with psql/DBeaver on port 5433
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d opencart_phase6"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  db-configure:
+    image: postgres:16
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGPASSWORD: postgres
+    volumes:
+      - ./database/create_app_role.sql:/configure/create_app_role.sql:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["psql -h db -U postgres -d opencart_phase6 -v ON_ERROR_STOP=1 -f /configure/create_app_role.sql"]
+    restart: "no"
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+      db-configure:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: postgresql+psycopg://phase6_app:admin123@db:5432/opencart_phase6
+      OLLAMA_BASE_URL: http://192.168.1.195:11434
+      OLLAMA_CHAT_MODEL: gpt-oss:20b
+      OLLAMA_EMBED_MODEL: nomic-embed-text
+      RAG_ANSWER_PROVIDER: ollama
+      RAG_TOP_K: 12
+      RAG_MAX_DISTANCE: 0.65
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      FAISS_DIR: /app/storage/faiss
+    volumes:
+      - faiss_data:/app/storage/faiss
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  faiss_data:

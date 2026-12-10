@@ -42,7 +42,7 @@ class Settings(BaseSettings):
     rec_session_size: int = 10           # most recent interactions that form the short-term profile
 
     # --- gift advisor (Ollama + Qwen) ---
-    ollama_url: str = "http://localhost:11434"
+    ollama_url: str = "http://192.168.1.195:11434"
     ollama_model: str = "qwen2.5:3b"
     ollama_timeout: int = 240
     chat_max_messages: int = 12

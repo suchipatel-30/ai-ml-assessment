@@ -1,0 +1,13 @@
+{
+  "models": [
+    "gpt-oss:20b",
+    "dlasher/Qwen3.5-4B:IQ4_NL",
+    "qwen3:8b"
+  ],
+  "judge_model": "qwen3:8b",
+  "embed_model": "nomic-embed-text",
+  "n_questions": 5,
+  "temperature": 0.0,
+  "seed": 42,
+  "ollama_host": "http://192.168.1.195:11434"
+}
